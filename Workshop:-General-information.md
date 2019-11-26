@@ -27,7 +27,7 @@ For an active participation, we recommend that you...
 `$ conda env create -f gen_mod.yml`
 
 `$ conda activate gen_mod`
-* download the folder with the examples to be used in the workshop and put it in the same folder as the repository:
+* download the folder with the examples to be used in the workshop and put it in the same folder as the repository (eventually replace an existing one):
 
 https://syncandshare.lrz.de/getlink/fiHYsEHxgJBhM342MJhQKg3E/
 
